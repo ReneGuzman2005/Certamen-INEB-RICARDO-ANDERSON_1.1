@@ -1,0 +1,54 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="CertamenCTI.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Conn_Certamen_01" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;User Id=uvfswtmqdel3xo0t;Password=Q7RpAvuw7wSupxozvGuV;Host=blkmltjetowsf6oit08m-mysql.services.clever-cloud.com;Database=blkmltjetowsf6oit08m&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.MySql&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">User Id=uvfswtmqdel3xo0t;Password=Q7RpAvuw7wSupxozvGuV;Host=blkmltjetowsf6oit08m-mysql.services.clever-cloud.com;Database=blkmltjetowsf6oit08m</Value>
+    </Setting>
+    <Setting Name="b86buylb0xeu1yfksijeConnectionString" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;User Id=ufgzfjqetrjogqsm;Host=b86buylb0xeu1yfksije-mysql.services.clever-cloud.com;Database=b86buylb0xeu1yfksije;Persist Security Info=True&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.MySql&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">User Id=ufgzfjqetrjogqsm;Host=b86buylb0xeu1yfksije-mysql.services.clever-cloud.com;Database=b86buylb0xeu1yfksije;Persist Security Info=True</Value>
+    </Setting>
+    <Setting Name="b86buylb0xeu1yfksijeConnectionString1" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;User Id=ufgzfjqetrjogqsm;Password=HGpmdeNMkqkkru1QoVpB;Host=b86buylb0xeu1yfksije-mysql.services.clever-cloud.com;Database=b86buylb0xeu1yfksije;Persist Security Info=False&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.MySql&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">User Id=ufgzfjqetrjogqsm;Password=HGpmdeNMkqkkru1QoVpB;Host=b86buylb0xeu1yfksije-mysql.services.clever-cloud.com;Database=b86buylb0xeu1yfksije;Persist Security Info=False</Value>
+    </Setting>
+    <Setting Name="prueba_database" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;User Id=u1agiczlouhbvaey;Password=sTCDG7smPRwY0cZrAbMD;Host=bhtsufcj5acyqk91huaf-mysql.services.clever-cloud.com;Database=bhtsufcj5acyqk91huaf&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.MySql&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">User Id=u1agiczlouhbvaey;Password=sTCDG7smPRwY0cZrAbMD;Host=bhtsufcj5acyqk91huaf-mysql.services.clever-cloud.com;Database=bhtsufcj5acyqk91huaf</Value>
+    </Setting>
+    <Setting Name="certamen02" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;provider=MySQL;User Id=up2x15nibunfmlfl;Password=Rm1ixNkmhMZuFpkXjrsN;Host=bnnuqjzxiyisanfx2q3e-mysql.services.clever-cloud.com;Database=bnnuqjzxiyisanfx2q3e;Persist Security Info=True&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.Universal&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">provider=MySQL;User Id=up2x15nibunfmlfl;Password=Rm1ixNkmhMZuFpkXjrsN;Host=bnnuqjzxiyisanfx2q3e-mysql.services.clever-cloud.com;Database=bnnuqjzxiyisanfx2q3e;Persist Security Info=True</Value>
+    </Setting>
+    <Setting Name="certamen" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;ConnectionString&gt;provider=MySQL;User Id=up2x15nibunfmlfl;Password=Rm1ixNkmhMZuFpkXjrsN;Host=bvhsneh9im88hkhm9wpc-mysql.services.clever-cloud.com;Database=bvhsneh9im88hkhm9wpc;Port=21545;Persist Security Info=True&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;Devart.Data.Universal&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">provider=MySQL;User Id=up2x15nibunfmlfl;Password=Rm1ixNkmhMZuFpkXjrsN;Host=bvhsneh9im88hkhm9wpc-mysql.services.clever-cloud.com;Database=bvhsneh9im88hkhm9wpc;Port=21545;Persist Security Info=True</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

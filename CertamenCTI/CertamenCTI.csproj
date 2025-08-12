@@ -1,0 +1,490 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E25C4B28-BF4A-4612-84F2-BBA60286AB9C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CertamenCTI</RootNamespace>
+    <AssemblyName>CertamenCTI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\kathe\Downloads\certamen_instalador\señoritas\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>75</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>CertamenCTI.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>1ECF9CDBD6CE066F04D439C72E9AD796D4B908C2</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>CertamenCTI_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>SeñoritaCoronaLogo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.3.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Devart.Data, Version=6.0.10.0, Culture=neutral, PublicKeyToken=09af7300eec23701, processorArchitecture=MSIL" />
+    <Reference Include="Devart.Data.Linq, Version=5.0.151.0, Culture=neutral, PublicKeyToken=09af7300eec23701, processorArchitecture=MSIL" />
+    <Reference Include="Devart.Data.MySql, Version=9.3.10.0, Culture=neutral, PublicKeyToken=09af7300eec23701, processorArchitecture=MSIL" />
+    <Reference Include="Devart.Data.Universal, Version=5.1.10.0, Culture=neutral, PublicKeyToken=09af7300eec23701, processorArchitecture=MSIL" />
+    <Reference Include="FluentMigrator, Version=5.2.0.0, Culture=neutral, PublicKeyToken=aacfc7de5acabf05, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentMigrator.5.2.0\lib\netstandard2.0\FluentMigrator.dll</HintPath>
+    </Reference>
+    <Reference Include="FluentMigrator.Abstractions, Version=5.2.0.0, Culture=neutral, PublicKeyToken=aacfc7de5acabf05, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentMigrator.Abstractions.5.2.0\lib\netstandard2.0\FluentMigrator.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="FluentMigrator.Extensions.MySql, Version=5.2.0.0, Culture=neutral, PublicKeyToken=aacfc7de5acabf05, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentMigrator.Extensions.MySql.5.2.0\lib\netstandard2.0\FluentMigrator.Extensions.MySql.dll</HintPath>
+    </Reference>
+    <Reference Include="FluentMigrator.Runner.Core, Version=5.2.0.0, Culture=neutral, PublicKeyToken=aacfc7de5acabf05, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentMigrator.Runner.Core.5.2.0\lib\netstandard2.0\FluentMigrator.Runner.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="FluentMigrator.Runner.MySql, Version=5.2.0.0, Culture=neutral, PublicKeyToken=aacfc7de5acabf05, processorArchitecture=MSIL">
+      <HintPath>..\packages\FluentMigrator.Runner.MySql.5.2.0\lib\netstandard2.0\FluentMigrator.Runner.MySql.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.26.1.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.26.1\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Configuration.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.8.0.0\lib\net462\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=8.0.0.1, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.8.0.1\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.8.0.0\lib\net462\Microsoft.Extensions.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.1, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.8.0.1\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.8.0.0\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.8.0.0\lib\net462\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.4.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.4.0\lib\net462\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data.Entity.EF6, Version=6.10.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySqlConnector, Version=2.0.0.0, Culture=neutral, PublicKeyToken=d33d3e53aa5f8c92, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySqlConnector.2.3.7\lib\net471\MySqlConnector.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.8.0.0\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Entity.Design" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.8.0.1\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.8.0.0\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZstdSharp, Version=0.7.6.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZstdSharp.Port.0.7.6\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="bnnuqjzxiyisanfx2q3eDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>bnnuqjzxiyisanfx2q3eDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="certa.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>certa.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="certamen_organizacion.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>certamen_organizacion.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Clases\AgrJurado.cs" />
+    <Compile Include="Clases\cargaDatosDTB.cs" />
+    <Compile Include="Clases\conexionBaseDatosManipulacion.cs" />
+    <Compile Include="Clases\contadorCategoriasSql.cs" />
+    <Compile Include="Clases\frond\fAdministracion.cs" />
+    <Compile Include="Clases\frond\FormControlCTG.cs" />
+    <Compile Include="Clases\frond\FormImprimir.cs" />
+    <Compile Include="Clases\frond\Formtablapuntos.cs" />
+    <Compile Include="Clases\insertarPuntos.cs" />
+    <Compile Include="Clases\frond\Modific.cs" />
+    <Compile Include="Clases\frond\ModificSemiFinal.cs" />
+    <Compile Include="Clases\frond\Modific_Inicio.cs" />
+    <Compile Include="Clases\frond\nombreStatitco.cs" />
+    <Compile Include="Clases\SAadminIngresos.cs" />
+    <Compile Include="Formularios\administracion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\administracion.Designer.cs">
+      <DependentUpon>administracion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\controlCTG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\controlCTG.designer.cs">
+      <DependentUpon>controlCTG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\ctgInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\ctgInicio.Designer.cs">
+      <DependentUpon>ctgInicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaMensaje.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaMensaje.Designer.cs">
+      <DependentUpon>PortadaMensaje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaTrajeBano.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaTrajeBano.Designer.cs">
+      <DependentUpon>PortadaTrajeBano.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaFantasia1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaFantasia1.Designer.cs">
+      <DependentUpon>PortadaFantasia1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaCoreografia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaCoreografia.Designer.cs">
+      <DependentUpon>PortadaCoreografia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\formAgregarJurado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\formAgregarJurado.Designer.cs">
+      <DependentUpon>formAgregarJurado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Imprimir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Imprimir.designer.cs">
+      <DependentUpon>Imprimir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaTrajeGala.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaTrajeGala.Designer.cs">
+      <DependentUpon>PortadaTrajeGala.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\sesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\sesion.Designer.cs">
+      <DependentUpon>sesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\tabla de puntos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\tabla de puntos.Designer.cs">
+      <DependentUpon>tabla de puntos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaFinal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\portadas\PortadaFinal.Designer.cs">
+      <DependentUpon>PortadaFinal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Clases\variosProcesos.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="pruebas_formulario.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pruebas_formulario.xsd</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Formularios\administracion.resx">
+      <DependentUpon>administracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\controlCTG.resx">
+      <DependentUpon>controlCTG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\ctgInicio.resx">
+      <DependentUpon>ctgInicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaFinal.resx">
+      <DependentUpon>PortadaFinal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaMensaje.resx">
+      <DependentUpon>PortadaMensaje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaTrajeBano.resx">
+      <DependentUpon>PortadaTrajeBano.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaFantasia1.resx">
+      <DependentUpon>PortadaFantasia1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaCoreografia.resx">
+      <DependentUpon>PortadaCoreografia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\formAgregarJurado.resx">
+      <DependentUpon>formAgregarJurado.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Imprimir.resx">
+      <DependentUpon>Imprimir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\portadas\PortadaTrajeGala.resx">
+      <DependentUpon>PortadaTrajeGala.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\sesion.resx">
+      <DependentUpon>sesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\tabla de puntos.resx">
+      <DependentUpon>tabla de puntos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="bnnuqjzxiyisanfx2q3eDataSet.xsc">
+      <DependentUpon>bnnuqjzxiyisanfx2q3eDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="bnnuqjzxiyisanfx2q3eDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>bnnuqjzxiyisanfx2q3eDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="bnnuqjzxiyisanfx2q3eDataSet.xss">
+      <DependentUpon>bnnuqjzxiyisanfx2q3eDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="certa.xsc">
+      <DependentUpon>certa.xsd</DependentUpon>
+    </None>
+    <None Include="certa.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>certa.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="certa.xss">
+      <DependentUpon>certa.xsd</DependentUpon>
+    </None>
+    <None Include="CertamenCTI_TemporaryKey.pfx" />
+    <None Include="certamen_organizacion.xsc">
+      <DependentUpon>certamen_organizacion.xsd</DependentUpon>
+    </None>
+    <None Include="certamen_organizacion.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>certamen_organizacion.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="certamen_organizacion.xss">
+      <DependentUpon>certamen_organizacion.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Clases\frond\IMPIMG.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="pruebas_formulario.xsc">
+      <DependentUpon>pruebas_formulario.xsd</DependentUpon>
+    </None>
+    <None Include="pruebas_formulario.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>pruebas_formulario.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="pruebas_formulario.xss">
+      <DependentUpon>pruebas_formulario.xsd</DependentUpon>
+    </None>
+    <None Include="recursosPictures\Help_icon.png" />
+    <None Include="Resources\btnImprimir.Image.png" />
+    <None Include="Resources\logocti-removebg-preview.png" />
+    <None Include="Resources\fondo_forms.png" />
+    <None Include="Resources\fondo_login.png" />
+    <None Include="Resources\fondoDEFI.png" />
+    <None Include="Resources\logoCorona.png" />
+    <None Include="Resources\equisBlanco.png" />
+    <None Include="Resources\minBlanco.png" />
+    <None Include="Resources\cruz.png" />
+    <None Include="Resources\equis_verde.png" />
+    <None Include="Resources\menos %281%29.png" />
+    <None Include="Resources\fondo_panelSeñoritaCTI.jpg" />
+    <None Include="Resources\panelCTI2024.png" />
+    <None Include="Resources\panelCTI2024dorado.png" />
+    <None Include="Resources\fondoPanelcandidatadorado.png" />
+    <None Include="Resources\fondoDEFI2.png" />
+    <None Include="Resources\fondoDEFI3.png" />
+    <None Include="Resources\ExcelenteConvertido2.wav" />
+    <None Include="Resources\ExcelenteConvertido.wav" />
+    <None Include="Resources\ErrorConvertido2.wav" />
+    <None Include="Resources\ErrorConvertido.wav" />
+    <None Include="Resources\panelInfoCTI.png" />
+    <None Include="Resources\INICIOFRAY1.png" />
+    <None Include="Resources\portadasFray.png" />
+    <None Include="Resources\PanelInfoFray.png" />
+    <None Include="Resources\LOGO_FRAY-removebg-preview.png" />
+    <None Include="Resources\fondo_login_f.png" />
+    <None Include="Resources\CORONA_F.png" />
+    <None Include="Resources\panel_ch.png" />
+    <None Include="Resources\portada_ctg_SÑ.png" />
+    <None Include="Resources\portada_sñ.png" />
+    <None Include="Resources\ESCUDO AYUNTAMIENTO OFICIAL FINAL.png" />
+    <Content Include="Clases\IMPIMG.jpg" />
+    <None Include="Resources\login_belleza.png" />
+    <None Include="Resources\fondo_sistema %281%29.png" />
+    <None Include="Resources\logoINEB.png" />
+    <None Include="Resources\logoINEB1.png" />
+    <None Include="Resources\panel_blue.png" />
+    <None Include="Resources\fondo_sistema.png" />
+    <None Include="Resources\logoINEB2.png" />
+    <Content Include="SeñoritaCoronaLogo.ico" />
+    <Content Include="sonidos\Sonido%28encendido%29.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="adminSA\decripciones_Ctg\ctg_fantasia\" />
+    <Folder Include="adminSA\decripciones_Ctg\ctg_xxxxxxxx\" />
+    <Folder Include="adminSA\decripciones_Ctg\ctg_xxxxxxx\" />
+    <Folder Include="adminSA\decripciones_Ctg\ctg_xxxxxx\" />
+    <Folder Include="adminSA\decripciones_Ctg\ctg_xxxxx\" />
+    <Folder Include="adminSA\fotos_candidatas\ctg_fantasia\" />
+    <Folder Include="adminSA\fotos_candidatas\ctg_xxxxxxxx\" />
+    <Folder Include="adminSA\fotos_candidatas\ctg_xxxxxxx\" />
+    <Folder Include="adminSA\fotos_candidatas\ctg_xxxxxx\" />
+    <Folder Include="adminSA\fotos_candidatas\ctg_xxxxx\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
